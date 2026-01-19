@@ -19,7 +19,7 @@ const Skills = () => {
         {
             title: 'Frameworks & Libraries',
             icon: Layers,
-            skills: ['React'],
+            skills: ['React','Node.js'],
             color: 'from-purple-500 to-pink-500'
         },
         {
