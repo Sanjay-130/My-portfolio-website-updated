@@ -51,7 +51,7 @@ const Projects = () => {
             description: 'Responsive car-selling website optimized for smooth browsing and transactions with modern UI/UX design.',
             tech: ['HTML5', 'CSS3', 'JavaScript', 'PHP'],
             date: 'Mar 2023 – Jul 2023',
-            github: 'https://github.com/Sanjay3637/Super-Car-Website',
+            github: 'https://github.com/Sanjay3637/Super-Car-Selling-Website',
             image: project4,
             color: 'from-orange-500/20 to-red-500/20'
         },
