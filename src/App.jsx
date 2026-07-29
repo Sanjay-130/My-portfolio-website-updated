@@ -5,6 +5,7 @@ import About from './components/About';
 import Skills from './components/Skills';
 import Projects from './components/Projects';
 import Achievements from './components/Achievements';
+import Certifications from './components/Certifications';
 import Education from './components/Education';
 import Contact from './components/Contact';
 import './index.css';
@@ -20,6 +21,7 @@ function App() {
         <Skills />
         <Projects />
         <Achievements />
+        <Certifications />
         <Education />
         <Contact />
       </main>

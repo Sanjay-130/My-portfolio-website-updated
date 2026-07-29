@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { Code2, Database, Wrench, Layers } from 'lucide-react';
+import { Code2, Database, Wrench, Layers, Server } from 'lucide-react';
 import { staggerContainer, staggerItem } from '../utils/animations';
 
 const Skills = () => {
@@ -13,25 +13,31 @@ const Skills = () => {
         {
             title: 'Languages',
             icon: Code2,
-            skills: ['Java', 'JavaScript', 'HTML5', 'CSS3'],
+            skills: ['Java', 'JavaScript', 'HTML5', 'CSS3', 'Python (Basic)'],
             color: 'from-blue-500 to-cyan-500'
         },
         {
             title: 'Frameworks & Libraries',
             icon: Layers,
-            skills: ['React','Node.js'],
+            skills: ['React.js', 'Node.js', 'Express.js', 'TensorFlow.js'],
             color: 'from-purple-500 to-pink-500'
+        },
+        {
+            title: 'Backend & APIs',
+            icon: Server,
+            skills: ['REST APIs', 'JWT Authentication', 'RBAC'],
+            color: 'from-indigo-500 to-violet-500'
         },
         {
             title: 'Databases',
             icon: Database,
-            skills: ['MySQL', 'MongoDB'],
+            skills: ['MySQL (JDBC, XAMPP)', 'MongoDB'],
             color: 'from-green-500 to-emerald-500'
         },
         {
             title: 'Tools & Platforms',
             icon: Wrench,
-            skills: ['Git', 'VS Code', 'AWS', 'OpenCV (Basics)'],
+            skills: ['TensorFlow.js', 'OpenCV (Basics)', 'Git', 'GitHub', 'VS Code', 'AWS'],
             color: 'from-orange-500 to-red-500'
         },
     ];
@@ -60,7 +66,7 @@ const Skills = () => {
                     </p>
                 </motion.div>
 
-                <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
+                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
                     {skillCategories.map((category, index) => (
                         <motion.div
                             key={index}

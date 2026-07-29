@@ -12,6 +12,7 @@ const About = () => {
     const stats = [
         { label: 'LeetCode Solved', value: '270+' },
         { label: 'Published Research Paper', value: '1' },
+        { label: 'IBM SkillsBuild Certification', value: '1' },
     ];
 
     return (
@@ -57,10 +58,10 @@ const About = () => {
                         <div className="space-y-4">
                             <h3 className="text-3xl font-bold text-gray-100">Full-Stack <span className="text-primary-500">Developer</span></h3>
                             <p className="text-lg text-gray-400 leading-relaxed">
-                                Motivated and detail-oriented software engineer with a strong foundation in <span className="text-gray-200 font-medium">Java, React, and Full-Stack Development</span>.
+                                Motivated 2026 CSE graduate with strong expertise in <span className="text-gray-200 font-medium">Java, Object-Oriented Programming, and full-stack web development (MERN stack)</span>.
                             </p>
                             <p className="text-lg text-gray-400 leading-relaxed">
-                                Passionate about building <span className="text-gray-200 font-medium">impactful and scalable software solutions</span> that solve real-world problems. I thrive on technical challenges and continuous learning.
+                                Experienced in building <span className="text-gray-200 font-medium">AI-powered applications, RESTful APIs, and database-driven systems</span>. Proven ability to write clean, maintainable code and deliver end-to-end solutions.
                             </p>
                         </div>
 
@@ -82,7 +83,7 @@ const About = () => {
                 {/* Stats Grid */}
                 <motion.div
                     variants={staggerContainer}
-                    className="grid grid-cols-1 sm:grid-cols-2 gap-8 max-w-4xl mx-auto"
+                    className="grid grid-cols-1 sm:grid-cols-3 gap-8 max-w-5xl mx-auto"
                 >
                     {stats.map((stat, index) => (
                         <motion.div

@@ -9,7 +9,7 @@ const Header = () => {
     useEffect(() => {
         const handleScroll = () => {
             // Determine active section for highlighting
-            const sections = ['hero', 'about', 'skills', 'projects', 'achievements', 'education', 'contact'];
+            const sections = ['hero', 'about', 'skills', 'projects', 'achievements', 'certifications', 'education', 'contact'];
             for (const section of sections) {
                 const element = document.getElementById(section);
                 if (element) {
@@ -30,6 +30,7 @@ const Header = () => {
         { name: 'Skills', href: '#skills' },
         { name: 'Projects', href: '#projects' },
         { name: 'Achievements', href: '#achievements' },
+        { name: 'Certifications', href: '#certifications' },
         { name: 'Education', href: '#education' },
         { name: 'Contact', href: '#contact' },
     ];

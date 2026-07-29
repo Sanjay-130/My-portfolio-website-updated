@@ -37,7 +37,7 @@ const Contact = () => {
         {
             icon: Github,
             label: 'GitHub',
-            href: 'https://github.com/Sanjay3637',
+            href: 'https://github.com/Sanjay-130',
             color: 'hover:text-primary-500'
         },
         {
@@ -142,7 +142,7 @@ const Contact = () => {
             >
                 <div className="container mx-auto px-6">
                     <p className="text-gray-400 text-sm">
-                        © 2025 Sanjay R. Built with React & Tailwind CSS
+                        © 2026 Sanjay R. Built with React & Tailwind CSS
                     </p>
                 </div>
             </motion.footer>

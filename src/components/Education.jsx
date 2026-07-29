@@ -15,19 +15,19 @@ const Education = () => {
             institution: 'Sri Shakthi Institute of Engineering and Technology',
             university: 'Anna University',
             period: '2022 – 2026',
-            cgpa: '7.59*',
+            cgpa: '7.6*',
             type: 'Undergraduate'
         },
         {
             degree: 'Higher Secondary Certificate (HSC)',
-            institution: 'Secondary School',
+            institution: 'Sri Vivekananda Matriculation Hr. Sec. School',
             period: '2021 – 2022',
             percentage: '72.6%',
             type: 'Secondary'
         },
         {
             degree: 'Secondary School Leaving Certificate (SSLC)',
-            institution: 'Secondary School',
+            institution: 'Sri Vivekananda Matriculation Hr. Sec. School',
             period: '2019 – 2020',
             percentage: '81.4%',
             type: 'Secondary'

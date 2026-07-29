@@ -68,9 +68,11 @@ const Hero = () => {
                         >
                             <TypeAnimation
                                 sequence={[
-                                    'Software Developer',
+                                    'Java / Full Stack Developer',
                                     2000,
-                                    'Full-Stack Developer',
+                                    'MERN Stack Developer',
+                                    2000,
+                                    'Software Engineer',
                                     2000,
                                 ]}
                                 wrapper="span"
@@ -84,7 +86,7 @@ const Hero = () => {
                             variants={slideUp}
                             className="text-lg md:text-xl text-gray-400 mb-12 max-w-2xl mx-auto"
                         >
-                            I build scalable software and intelligent systems.
+                            2026 CSE graduate with expertise in Java, OOP, and full-stack web development (MERN stack).
                         </motion.p>
 
                         <motion.div
@@ -115,7 +117,7 @@ const Hero = () => {
                             className="flex items-center justify-center gap-6"
                         >
                             <motion.a
-                                href="https://github.com/Sanjay3637"
+                                href="https://github.com/Sanjay-130"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 whileHover={{ scale: 1.2, y: -5 }}
