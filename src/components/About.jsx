@@ -67,7 +67,7 @@ const About = () => {
 
                         <div className="flex flex-wrap gap-4 pt-4">
                             <motion.a
-                                href="/SANJAY R - 714022104130.pdf"
+                                href="/Sanjay.R - Resume.pdf"
                                 download="Sanjay_Resume.pdf"
                                 whileHover={{ scale: 1.02, y: -2 }}
                                 whileTap={{ scale: 0.98 }}
